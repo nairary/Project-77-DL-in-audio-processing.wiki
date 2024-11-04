@@ -4,8 +4,9 @@
 
 
 Для работы с данными из songsterr нужно реализовать механизм синхронизации midi трека и аудиофайла, первоначальная версия которого находится [здесь](https://github.com/nairary/Project-77-DL-in-audio-processing/tree/main/SynchronizationTool)
-Общепринятым алгоритмом, который лежит в основе большинства решений по синхронизации двух аудиофайлов является Dynamic Time Warping (DTW)
-![image](https://github.com/user-attachments/assets/105ff612-d2fc-4525-8211-6d51fce30a97)
+
+
+Мы будем пользоваться общепринятым алгоритмом, который лежит в основе большинства решений по синхронизации двух аудиофайлов - [Dynamic Time Warping (DTW)](https://www.audiolabs-erlangen.de/resources/MIR/FMP/C3/C3S2_DTWbasic.html), который оптимально выравнивает по времени две последовательности сигналов. 
 
  
 
