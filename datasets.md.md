@@ -17,3 +17,10 @@ https://disk.yandex.ru/d/OwgxFdiQ0JiE9w
 - Hooktheory_Train_MIDI.tar.gz - 80% от всего датасета midi для обучения модели
 - Hooktheory_Valid_MIDI.tar.gz - 10% от всего датасета midi для валидации модели
 - Hooktheory_Test_MIDI.tar.gz  - 10% от всего датасета midi для тестирования модели
+
+## GuitarSet
+- annotation.zip - Записи треков в формате jams
+- audio_hex-pickup_debleed.zip -
+- audio_hex-pickup_original.zip -
+- audio_mono-mic.zip - 
+- audio_mono-pickup_mix.zip - 
