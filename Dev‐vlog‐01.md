@@ -37,14 +37,15 @@
 Получаем итоговый [датасет](https://disk.yandex.com/d/Ftz859tUEj-9rA), ввиду его объема (~3 Gb) не выкладываем на github.
 Структура датасета:
 - `songs_data.json` - метаданные по аудио-файлам, имеющие следующую структуру:
-        ```json
+        
+```json
         "song_name": "Back In Black",
         "artist_name": "AC/DC",
         "midi": "export.144922106.mid",
         "midi_vocals": "filtered_midi_vocals/export.144922106_vocals.mid",
         "midi_others": "filtered_midi_others/export.144922106_others.mid",
         "separated": "yes"
-        ```
+```
 - `donwloads_audio` - скачанные с ютуб аудио не обработанные
 - `downloads_midi` - скачанные с songster midi - файлы, не обработанные
 - `midi_vocals` - выделенная вокальная дорожка
