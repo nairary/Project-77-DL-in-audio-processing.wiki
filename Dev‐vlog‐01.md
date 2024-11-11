@@ -36,10 +36,21 @@
 ### Итог
 Получаем итоговый [датасет](https://disk.yandex.com/d/Ftz859tUEj-9rA), ввиду его объема (~3 Gb) не выкладываем на github.
 Структура датасета:
-- `songs_data.json` - метаданные по аудио-файлам
-- `donwloads_audio` - скачанные с ютуб аудио
-- `downloads_midi` - скачанные с songster midi - файлы
-
+- `songs_data.json` - метаданные по аудио-файлам, имеющие следующую структуру:
+        ```json
+        "song_name": "Back In Black",
+        "artist_name": "AC/DC",
+        "midi": "export.144922106.mid",
+        "midi_vocals": "filtered_midi_vocals/export.144922106_vocals.mid",
+        "midi_others": "filtered_midi_others/export.144922106_others.mid",
+        "separated": "yes"
+        ```
+- `donwloads_audio` - скачанные с ютуб аудио не обработанные
+- `downloads_midi` - скачанные с songster midi - файлы, не обработанные
+- `midi_vocals` - выделенная вокальная дорожка
+- `midi_others` - остальные дорожки, кроме вокальной
+- `audio_vocals` - вырезанный demucs голос
+- `audio_no_vocals` - вырезанное все остальное
 Выкладываем `Songster_Youtube_scrap.ipynb` - файл для скраппинга и парсинга сайтов
 ### Дополнение датасета
 В недавнем времени была обнаружена [ссылка](https://www.songsterr.com/tags) позволяющая скачать больше, чем 500 песен, по этой ссылке нельзя перейти напрямую, поэтому она была пропущена, в дальнейшем при успешном использование датасета можем расширить его, распарсив эту страницу.
