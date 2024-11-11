@@ -39,6 +39,6 @@ JAMS (JSON Annotated Music Specification) это json-based формат для 
 
 # Сами даные хранятся в очень странном формате, я могу быть не прав в своих выводах!
 
-# [HookTheory](https://github.com/chrisdonahue/sheetsage/tree/main)
+# [HookTheory](https://github.com/chrisdonahue/sheetsage/tree/main?tab=readme-ov-file#hooktheory-dataset)
 
 
