@@ -34,3 +34,7 @@ ____
 ### /api/v1/models/predict ###
 
 Ручка для предикта, по полученному аудио-файлу выдаёт миди разметку в виде массива, а также загружает ``.mid`` файл в ``/logistical_regression/data/predictions/``
+# API - Видео  демонстрация
+
+
+https://youtu.be/dFQTXxoEdHs
